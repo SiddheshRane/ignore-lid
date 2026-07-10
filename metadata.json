@@ -2,6 +2,9 @@
   "name": "Ignore Lid",
   "description": "Ignores the lid switch action",
   "uuid": "ignore-lid@gnome-extensions.mfloto.com",
+  "session-modes": [
+    "user", "unlock-dialog"
+  ],
   "shell-version": [
     "49", "50"
   ],
